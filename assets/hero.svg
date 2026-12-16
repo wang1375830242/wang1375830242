@@ -50,7 +50,7 @@
   <!-- 卷目 -->
   <text x="176" y="366" font-size="17" fill="#23201B">TraeGuard</text>
   <text x="330" y="366" font-size="10.5" fill="#8B7C68" letter-spacing="0.5">JavaScript</text>
-  <text x="704" y="366" font-size="10.5" fill="#6E6252" text-anchor="end">★ 1</text>
+  <text x="704" y="366" font-size="10.5" fill="#6E6252" text-anchor="end">★ 2</text>
   <text x="176" y="385" font-size="10.5" fill="#6E6252">本地重试代理 · 控制面板 · 单文件 exe</text>
   <line x1="176" y1="398" x2="730" y2="398" stroke="#4A3C2A" stroke-opacity="0.2" stroke-dasharray="1 3"/>
 
@@ -85,8 +85,8 @@
   </g>
 
   <text x="756" y="422" font-size="10.5" fill="#8B7C68">40 个仓库</text>
-  <text x="756" y="440" font-size="10.5" fill="#8B7C68">26 颗星</text>
-  <text x="756" y="458" font-size="10.5" fill="#8B7C68">196 次落笔</text>
+  <text x="756" y="440" font-size="10.5" fill="#8B7C68">27 颗星</text>
+  <text x="756" y="458" font-size="10.5" fill="#8B7C68">197 次落笔</text>
   <text x="756" y="476" font-size="10.5" fill="#8B7C68">最近落笔 2026-11-25</text>
 
   <!-- 落花 -->
